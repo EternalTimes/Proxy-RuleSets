@@ -1,7 +1,7 @@
 # Adobe 激活阻断域名规则
 # 来源: https://www.macat.vip/list.txt
 # 格式转换自 hosts 格式（0.0.0.0）→ Clash/Surge DOMAIN 规则
-# 更新时间: 2026-12-20 13:49:52 (CST)
+# 更新时间: 2026-12-21 14:44:24 (CST)
 #
 DOMAIN,adobe.io
 DOMAIN,cc-api-data.adobe.io
@@ -7620,3 +7620,8 @@ DOMAIN,y35gonby2o.u0op6.adobestats.io
 DOMAIN,p16gljzz2p8.u0op6.adobestats.io
 DOMAIN,cyhys6dpc.ay6tu.adobestats.io
 DOMAIN,h4jjyl5bp.ay6tu.adobestats.io
+DOMAIN,k1szhxltd.u0op6.adobestats.io
+DOMAIN,cib3ho8x.u0op6.adobestats.io
+DOMAIN,rcvyqkyj5xo.h2uqz.adobestats.io
+DOMAIN,l9eyg9e67un.u0op6.adobestats.io
+DOMAIN,kq46ad8gt1s.u0op6.adobestats.io
